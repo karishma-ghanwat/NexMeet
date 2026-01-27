@@ -12,8 +12,9 @@ import ScreenShareIcon from '@mui/icons-material/ScreenShare';
 import StopScreenShareIcon from '@mui/icons-material/StopScreenShare';
 import ChatIcon from '@mui/icons-material/Chat';
 import { io } from "socket.io-client";
+import server from "../environment.js";
 
-const server_url = "http://localhost:9000";
+const server_url = server;
 var connections = {};
 const peerConnfigConnections = {
     iceServers: [

@@ -1,8 +1,9 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
+import server from "../environment.js";
 
 const AuthContext = createContext();
 
-const BASE_URL = "http://localhost:9000/api/v1/users";
+const BASE_URL = `${server}/api/v1/users`;
 
 export const AuthProvider = ({ children }) => {
     const [token, setToken] = useState(null);

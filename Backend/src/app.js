@@ -23,7 +23,7 @@ app.get("/", (req, res) => {
 });
 
 app.get("/home", (req, res) => {
-    res.send("jay sadguru!!, we are on home route");
+    res.send("we are on home route");
 });
 
 const start = async () => {
