@@ -1,0 +1,293 @@
+/* =========================
+   Global Reset
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================
+   Landing Page
+========================= */
+.landingPageContainer {
+    width: 100vw;
+    height: 100vh;
+    background: url(/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* =========================
+   Landing Navbar
+========================= */
+.landingNav {
+    height: 78px;
+    padding: 0 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(11, 29, 81, 0.92);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.landingNav h1 {
+    color: #FF9839;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.landingNav .navList {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.landingNav .navBtn {
+    min-width: 135px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Guest */
+.landingNav .guestBtn {
+    background: transparent;
+    color: #FF9839;
+    border: 1.5px solid #FF9839;
+}
+
+.landingNav .guestBtn:hover {
+    background: #FF9839;
+    color: #0B1D51;
+    transform: translateY(-2px);
+}
+
+/* Register */
+.landingNav .registerBtn {
+    background: #1f3a8a;
+    color: white;
+}
+
+.landingNav .registerBtn:hover {
+    background: #2c4fc3;
+    transform: translateY(-2px);
+}
+
+/* Login */
+.landingNav .loginBtn {
+    background: linear-gradient(135deg, #FF9839, #FF6F3B);
+    color: white;
+}
+
+.landingNav .loginBtn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 8px 22px rgba(255, 152, 57, 0.45);
+}
+
+/* =========================
+   Landing Main Section
+========================= */
+.landingMainContainer {
+    height: calc(100vh - 78px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem;
+}
+
+.content {
+    color: white;
+    font-size: 3.2rem;
+    font-weight: 700;
+    max-width: 600px;
+    line-height: 1.2;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    letter-spacing: -1px;
+}
+
+.landingMainContainer p {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.photo {
+    width: 480px;
+    height: 480px;
+    background: url("/photo.png") no-repeat center;
+    background-size: cover;
+    border-radius: 22px;
+    box-shadow:
+        0 0 60px rgba(120, 100, 255, 0.25),
+        0 18px 45px rgba(0, 0, 0, 0.45);
+}
+
+.getStartedBtn {
+    height: 2.8rem;
+    width: 9rem;
+    background: linear-gradient(135deg, #FF9839, #FF6F3B);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1.4rem;
+    margin-top: 1.5rem;
+    box-shadow: 0 6px 14px rgba(255, 152, 57, 0.4);
+    transition: all 0.3s ease;
+}
+
+.getStartedBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(255, 152, 57, 0.55);
+}
+
+.getStartedBtn a {
+    color: white;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+/* =========================
+   Home Page / Video Call
+========================= */
+.navBar {
+    height: 70px;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(11, 29, 81, 0.92);
+    color: #FF9839;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navBar h2 {
+    font-weight: 700;
+}
+
+.navRight {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.historyBox {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    color: #FF9839;
+    font-weight: 500;
+}
+
+.logoutBtn {
+    background: linear-gradient(135deg, #FF9839, #FF6F3B);
+    color: white;
+}
+
+.logoutBtn:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 18px rgba(255, 152, 57, 0.4);
+}
+
+.meetContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem;
+    height: calc(100vh - 70px);
+    background: url("/background.png") no-repeat center/cover;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.leftPanel {
+    flex: 1;
+    color: white;
+    max-width: 600px;
+}
+
+.leftPanel h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.5);
+}
+
+.meetingInput .MuiOutlinedInput-root {
+    background-color: white;
+}
+
+.rightPanel {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rightPanel img {
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(120, 100, 255, 0.25), 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* =========================
+   Responsive Design
+========================= */
+@media (max-width: 900px) {
+
+    .landingMainContainer,
+    .meetContainer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .photo {
+        width: 360px;
+        height: 360px;
+    }
+
+    .rightPanel img {
+        width: 300px;
+        margin-top: 2rem;
+    }
+
+    .leftPanel h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .content {
+        font-size: 2.2rem;
+    }
+
+    .photo {
+        width: 280px;
+        height: 280px;
+    }
+
+    .landingNav .navList {
+        gap: 10px;
+    }
+
+    .leftPanel h2 {
+        font-size: 1.6rem;
+    }
+
+    .rightPanel img {
+        width: 220px;
+    }
+}
