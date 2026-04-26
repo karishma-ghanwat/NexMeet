@@ -1,8 +1,10 @@
- .meetVideoContainer {
+ /* .meetVideoContainer {
      position: relative;
      height: 100vh;
      background: rgb(1, 4, 48);
  }
+
+
 
  .meetUserVideo {
      position: absolute;
@@ -64,4 +66,140 @@
  :global(.MuiOutlinedInput-root) {
      background-color: white;
 
+ } */
+ .meetVideoContainer {
+     position: relative;
+     height: 100vh;
+     background: rgb(1, 4, 48);
+
+     /* NEW: center content nicely */
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     gap: 15px;
+ }
+
+
+ /* Heading */
+ .meetVideoContainer h2 {
+     color: white;
+     margin-bottom: 10px;
+     font-weight: 600;
+ }
+
+
+ /* =========================
+   Username Field Styling
+========================= */
+
+ /* MUI TextField root */
+ :global(.MuiTextField-root) {
+     width: 260px;
+ }
+
+ /* Input box */
+ :global(.MuiOutlinedInput-root) {
+     background-color: white;
+     border-radius: 10px;
+ }
+
+ /* Input padding */
+ :global(.MuiOutlinedInput-input) {
+     padding: 12px;
+ }
+
+ /* =========================
+   Connect Button Styling
+========================= */
+
+ :global(.MuiButton-contained) {
+     width: 260px;
+     height: 42px;
+     border-radius: 10px !important;
+     font-weight: 600;
+     font-size: 15px;
+     text-transform: none !important;
+
+     background: linear-gradient(135deg, #FF9839, #FF6F3B) !important;
+     box-shadow: 0 6px 14px rgba(255, 152, 57, 0.4);
+     transition: all 0.3s ease;
+ }
+
+ :global(.MuiButton-contained:hover) {
+     transform: translateY(-2px);
+     box-shadow: 0 10px 24px rgba(255, 152, 57, 0.55);
+ }
+
+
+ /* =========================
+   Video Preview
+========================= */
+
+ .meetUserVideo {
+     position: absolute;
+     bottom: 10vh;
+     height: 20vh;
+     width: auto;
+     left: 0;
+     border-radius: 20px;
+ }
+
+
+ /* =========================
+   Controls
+========================= */
+
+ .buttonContainers {
+     position: absolute;
+     width: 100vw;
+     bottom: 0;
+     text-align: center;
+ }
+
+ .buttonContainers svg {
+     font-size: 3rem;
+ }
+
+
+ /* =========================
+   Conference View
+========================= */
+
+ .conferenceView {
+     display: flex;
+     padding: 10px;
+     gap: 10px;
+ }
+
+ .conferenceView video {
+     width: 40vw;
+     height: 20vh;
+     min-width: 30vw;
+     border-radius: 10px;
+ }
+
+
+ /* =========================
+   Chat Room
+========================= */
+
+ .chatRoom {
+     position: absolute;
+     height: 70vh;
+     right: 0;
+     background: white;
+     border-radius: 10px;
+     width: 25vw;
+     padding-inline: 20px;
+ }
+
+ .chatContainer {
+     position: relative;
+     height: 100%;
+ }
+
+ .chattingArea {
+     position: absolute;
+     bottom: 0;
  }
