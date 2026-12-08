@@ -166,7 +166,7 @@
    Conference View
 ========================= */
 
- .conferenceView {
+ /* .conferenceView {
      display: flex;
      padding: 10px;
      gap: 10px;
@@ -176,6 +176,24 @@
      width: 40vw;
      height: 20vh;
      min-width: 30vw;
+     border-radius: 10px;
+ } */
+
+ .conferenceView {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+     gap: 15px;
+     width: 100%;
+     padding: 15px;
+     box-sizing: border-box;
+ }
+
+ .conferenceView video {
+     width: 100%;
+     min-width: 0;
+     aspect-ratio: 16 / 9;
+     height: auto;
+     object-fit: cover;
      border-radius: 10px;
  }
 
