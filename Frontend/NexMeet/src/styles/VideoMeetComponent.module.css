@@ -181,11 +181,14 @@
 
  .conferenceView {
      display: grid;
-     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+     grid-template-columns: repeat(3, minmax(0, 1fr));
      gap: 15px;
      width: 100%;
-     padding: 15px;
+     max-width: 1500px;
+     margin: 0 auto;
+     padding: 20px;
      box-sizing: border-box;
+     align-content: center;
  }
 
  .conferenceView video {
@@ -194,9 +197,9 @@
      aspect-ratio: 16 / 9;
      height: auto;
      object-fit: cover;
-     border-radius: 10px;
+     border-radius: 12px;
+     background: #202020;
  }
-
 
  /* =========================
    Chat Room
@@ -220,4 +223,18 @@
  .chattingArea {
      position: absolute;
      bottom: 0;
+ }
+
+ /* Tablets */
+ @media (max-width: 900px) {
+     .conferenceView {
+         grid-template-columns: repeat(2, minmax(0, 1fr));
+     }
+ }
+
+ /* Mobile screens */
+ @media (max-width: 600px) {
+     .conferenceView {
+         grid-template-columns: 1fr;
+     }
  }
